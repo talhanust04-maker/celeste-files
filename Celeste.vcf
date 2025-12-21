@@ -2,6 +2,7 @@ BEGIN:VCARD
 VERSION:3.0
 FN;CHARSET=UTF-8:
 N;CHARSET=UTF-8:;;;;
+PHOTO;VALUE=URI:https://raw.githubusercontent.com/talhanust04-maker/celeste-files/main/celeste%20image.jpeg
 EMAIL;CHARSET=UTF-8;type=HOME,INTERNET:celeste@a.imsg.co
 EMAIL;CHARSET=UTF-8;type=HOME,INTERNET:celeste@a.imsg.co
 TEL;TYPE=WORK,VOICE:+12342353783
